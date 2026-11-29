@@ -43,8 +43,8 @@ const About = () => {
   available: true
 };`;
   const stats = [
-    { value: "2.5+", label: t.stats[0] },
-    { value: "12+", label: t.stats[1] },
+    { value: "2+", label: t.stats[0] },
+    { value: "20+", label: t.stats[1] },
     { value: "20+", label: t.stats[2] },
     { value: "100%", label: t.stats[3] },
   ];

@@ -16,13 +16,13 @@ const experiences: ExperienceItem[] = [
     id: "freelance",
     company: "Freelance",
     current: true,
-    technologies: ["React", "TypeScript", "FastAPI", "PostGIS", "aiogram"],
+    technologies: ["React", "TypeScript", "FastAPI", "aiogram", "Telegram Bots"],
   },
   {
     id: "mimoram",
     company: "Mimoram · AI startup",
     current: false,
-    technologies: ["React", "TypeScript", "Python", "FastAPI", "AI"],
+    technologies: ["React", "TypeScript", "FastAPI", "PostGIS", "AI"],
   },
   {
     id: "cognilabs",

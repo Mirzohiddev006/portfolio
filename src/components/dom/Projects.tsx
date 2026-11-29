@@ -38,7 +38,7 @@ export const projects: Project[] = [
     title: "Furniture Marketplace",
     visual: "map",
     accent: "#00ffff",
-    context: "Freelance",
+    context: "Mimoram",
     technologies: ["React", "FastAPI", "PostgreSQL", "PostGIS", "Python"],
     featured: true,
   },
